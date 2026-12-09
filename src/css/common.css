@@ -1,4 +1,6 @@
 body {
+  width: min(100%, 1280px);
+  margin: 0 auto;
   font-family: 'Inter', sans-serif;
   font-size: 16px;
   color: #fbfbfb;
