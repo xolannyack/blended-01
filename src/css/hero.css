@@ -1,1 +1,92 @@
-/* Сюди додавай стилі частинки Hero */
+.hero {
+  padding: 180px 20px 176px;
+  text-align: center;
+}
+
+.hero__container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.hero__title {
+  max-width: 960px;
+  margin: 0 auto;
+  color: #fbfbfb;
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.hero__title-line {
+  display: block;
+}
+
+.hero__description {
+  max-width: 600px;
+  margin: 24px auto 0;
+  color: rgba(251, 251, 251, 0.64);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.hero__button {
+  display: inline-flex;
+  min-width: 166px;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 34px;
+  padding: 14px 32px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background-color: #1b414b;
+  color: #fbfbfb;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.3;
+  transition: background-color 200ms ease, outline-color 200ms ease;
+}
+
+.hero__button:hover {
+  background-color: #245661;
+}
+
+.hero__button:focus {
+  outline: 2px solid #fbfbfb;
+  outline-offset: 4px;
+}
+
+.hero__button:active {
+  background-color: #2b6672;
+}
+
+@media (max-width: 767px) {
+  .hero {
+    padding: 112px 24px 120px;
+  }
+
+  .hero__title {
+    font-size: clamp(36px, 9vw, 48px);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+  }
+
+  .hero__title-line {
+    display: inline;
+  }
+
+  .hero__description {
+    max-width: 440px;
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .hero__button {
+    min-width: 162px;
+    min-height: 48px;
+    margin-top: 28px;
+  }
+}
