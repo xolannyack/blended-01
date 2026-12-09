@@ -235,6 +235,24 @@
     justify-content: center;
   }
 
+  .header-inner:has(.mobile-menu[open]) .header-social-list {
+    position: absolute;
+    top: calc(100vh - var(--mobile-header-top) - 40px);
+    left: 50%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transform: translateX(-50%);
+  }
+
+  .header-inner:has(.mobile-menu[open]) .header-social-link {
+    color: #fbfbfb;
+  }
+
+  .header-inner:has(.mobile-menu[open]) .header-social-icon {
+    --social-cutout: #0e1823;
+  }
+
   .mobile-menu[open] .mobile-menu-icon::before,
   .mobile-menu[open] .mobile-menu-icon::after {
     background-color: #00635d;
