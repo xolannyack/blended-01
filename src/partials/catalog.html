@@ -1,8 +1,132 @@
-<!-- =====================CATALOG============================
-Зверніть увагу!                                             ||
-Скелет (html, head, body) в цей файл додавати не потрібно!  ||
-Додаємо тільки розмітку своєї частинки                      ||
-                                                            ||
-Коректний відносний шлях до зображень має такий вигляд      ||
-<img src="/img/catalog/yaht-1.jpg" alt="">                  ||
-========================================================== -->
+<section class="catalog" id="catalog" aria-labelledby="catalog-title">
+  <div class="catalog__container">
+    <h2 class="catalog__title" id="catalog-title">
+      <span class="catalog__title-line">
+        Choose your dream yacht<span class="catalog__desktop-and"> and</span>
+        <br class="catalog__title-break" />
+        <span class="catalog__tablet-and">and </span>sail away into the sunset
+      </span>
+    </h2>
+
+    <ul class="catalog__list">
+      <li class="catalog__card">
+        <img
+          class="catalog__image"
+          src="/img/catalog/yaht-1.jpg"
+          alt="Arrow yacht sailing over clear turquoise water"
+          width="345"
+          height="260"
+        />
+        <div class="catalog__details">
+          <div class="catalog__card-heading">
+            <h3 class="catalog__name">Arrow</h3>
+            <p class="catalog__type">Luxury yachts</p>
+          </div>
+          <ul class="catalog__specifications" aria-label="Arrow specifications">
+            <li class="catalog__specification">
+              <span class="catalog__label">Length</span>
+              <span class="catalog__value">48m(155ft)</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Builder</span>
+              <span class="catalog__value">Admiral</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Built</span>
+              <span class="catalog__value">2021</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Guests</span>
+              <span class="catalog__value">11 in 5 cabins</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Price</span>
+              <span class="catalog__value">€33,500,000</span>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="catalog__card">
+        <img
+          class="catalog__image"
+          src="/img/catalog/yaht-2.jpg"
+          alt="Benetti Oasis 40 yacht seen from above at sea"
+          width="345"
+          height="260"
+        />
+        <div class="catalog__details">
+          <div class="catalog__card-heading">
+            <h3 class="catalog__name">Benetti Oasis 40</h3>
+            <p class="catalog__type">Luxury yachts</p>
+          </div>
+          <ul
+            class="catalog__specifications"
+            aria-label="Benetti Oasis 40 specifications"
+          >
+            <li class="catalog__specification">
+              <span class="catalog__label">Length</span>
+              <span class="catalog__value">41m(133ft)</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Builder</span>
+              <span class="catalog__value">Benetti</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Built</span>
+              <span class="catalog__value">2025</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Guests</span>
+              <span class="catalog__value">10 in 5 cabins</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Price</span>
+              <span class="catalog__value">€23,210,000</span>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="catalog__card">
+        <img
+          class="catalog__image"
+          src="/img/catalog/yaht-3.jpg"
+          alt="Belle Anna motor yacht beside a rocky coastline at sunset"
+          width="345"
+          height="260"
+        />
+        <div class="catalog__details">
+          <div class="catalog__card-heading">
+            <h3 class="catalog__name">Belle Anna</h3>
+            <p class="catalog__type">Luxury yachts</p>
+          </div>
+          <ul class="catalog__specifications" aria-label="Belle Anna specifications">
+            <li class="catalog__specification">
+              <span class="catalog__label">Length</span>
+              <span class="catalog__value">50m(155ft)</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Builder</span>
+              <span class="catalog__value">ISA</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Built</span>
+              <span class="catalog__value">2012</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Guests</span>
+              <span class="catalog__value">12 in 6 cabins</span>
+            </li>
+            <li class="catalog__specification">
+              <span class="catalog__label">Price</span>
+              <span class="catalog__value">€21,000,000</span>
+            </li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+
+    <button class="catalog__button" type="button">Yacht rental</button>
+  </div>
+</section>
