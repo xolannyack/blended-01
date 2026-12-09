@@ -1,5 +1,103 @@
-<!-- =======================HEADER===========================
-Зверніть увагу!                                             ||
-Скелет (html, head, body) в цей файл додавати не потрібно!  ||
-Додаємо тільки розмітку своєї частинки                      ||
-========================================================== -->
+<!-- =======================HEADER========================== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="header-logo" href="/" aria-label="YachtJet home">yachtjet</a>
+
+    <nav class="header-nav" aria-label="Primary navigation">
+      <ul class="header-nav-list">
+        <li><a class="header-nav-link" href="#about">About</a></li>
+        <li><a class="header-nav-link" href="#catalog">Yachts</a></li>
+        <li><a class="header-nav-link" href="#reviews">Reviews</a></li>
+      </ul>
+    </nav>
+
+    <ul class="header-social-list" aria-label="Social media links">
+      <li>
+        <a
+          class="header-social-link"
+          href="https://www.instagram.com/"
+          aria-label="Instagram"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="header-social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect
+              x="2.5"
+              y="2.5"
+              width="19"
+              height="19"
+              rx="5.2"
+              fill="currentColor"
+            />
+            <circle
+              cx="12"
+              cy="12"
+              r="4.1"
+              fill="none"
+              stroke="var(--social-cutout, #fbfbfb)"
+              stroke-width="2.2"
+            />
+            <circle
+              cx="17.3"
+              cy="6.8"
+              r="1.1"
+              fill="var(--social-cutout, #fbfbfb)"
+            />
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          class="header-social-link"
+          href="https://www.youtube.com/"
+          aria-label="YouTube"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="header-social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="currentColor" />
+            <rect
+              x="6.5"
+              y="8.25"
+              width="11"
+              height="7.5"
+              rx="2.7"
+              fill="var(--social-cutout, #fbfbfb)"
+            />
+            <path d="m11 10 4 2-4 2v-4Z" fill="currentColor" />
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a
+          class="header-social-link"
+          href="https://www.facebook.com/"
+          aria-label="Facebook"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="header-social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="currentColor" />
+            <path
+              d="M13.3 20v-7h2.4l.4-2.8h-2.8V8.4c0-.8.2-1.4 1.4-1.4h1.5V4.5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v1.9H8v2.8h2.3v7h3Z"
+              fill="var(--social-cutout, #fbfbfb)"
+            />
+          </svg>
+        </a>
+      </li>
+    </ul>
+
+    <details class="mobile-menu">
+      <summary class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+        <span class="mobile-menu-icon" aria-hidden="true"></span>
+      </summary>
+      <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="#about">About</a></li>
+          <li><a class="mobile-nav-link" href="#catalog">Yachts</a></li>
+          <li><a class="mobile-nav-link" href="#reviews">Reviews</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
