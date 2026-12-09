@@ -1,1 +1,151 @@
-/* Сюди додавай стилі частинки Hero */
+.hero {
+  min-height: 800px;
+  padding: 245px 24px 120px;
+  background-image: url('../img/hero/hero-desk-img.png');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+}
+
+.hero__container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.hero__title {
+  width: 100%;
+  max-width: 1001px;
+  margin: 0 auto;
+  color: #fbfbfb;
+  font-size: 80px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.hero__title-line {
+  display: block;
+}
+
+.hero__tablet-break {
+  display: none;
+}
+
+.hero__description {
+  max-width: 597px;
+  margin: 20px auto 0;
+  color: #b4b7ba;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.hero__button {
+  display: inline-flex;
+  width: 180px;
+  height: 52px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 48px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  background-color: #1b414b;
+  color: #fbfbfb;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.2;
+  transition:
+    background-color 200ms ease,
+    outline-color 200ms ease;
+}
+
+.hero__button:hover {
+  background-color: #245661;
+}
+
+.hero__button:focus-visible {
+  outline: 2px solid #fbfbfb;
+  outline-offset: 4px;
+}
+
+.hero__button:active {
+  background-color: #2b6672;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero {
+    padding-top: 220px;
+  }
+
+  .hero__container {
+    max-width: 720px;
+  }
+
+  .hero__title {
+    max-width: 700px;
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+
+  .hero__title-line {
+    display: inline;
+  }
+
+  .hero__tablet-break {
+    display: inline;
+  }
+
+  .hero__description {
+    margin-top: 24px;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 800px;
+    padding: 260px 20px 120px;
+  }
+
+  .hero__container {
+    max-width: 335px;
+  }
+
+  .hero__title {
+    max-width: 335px;
+    font-size: 32px;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  .hero__title-line {
+    display: inline;
+  }
+
+  .hero__description {
+    max-width: 335px;
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.2;
+  }
+
+  .hero__button {
+    width: 140px;
+    height: 48px;
+    margin-top: 32px;
+    padding: 0 12px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__button {
+    transition: none;
+  }
+}
