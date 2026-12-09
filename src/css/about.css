@@ -1,1 +1,130 @@
-/* Сюди додавай стилі частинки About */
+.about {
+  padding: 0 24px 180px;
+}
+
+.about__container {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 3fr);
+  align-items: stretch;
+  gap: 32px;
+  max-width: 1184px;
+  margin: 0 auto;
+}
+
+.about__title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.about__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: space-between;
+  gap: 48px 24px;
+  min-height: 432px;
+  margin: 0;
+  padding: 88px 48px;
+  border-radius: 24px;
+  background-color: #1b414b;
+  list-style: none;
+}
+
+.about__item {
+  min-width: 0;
+}
+
+.about__number {
+  display: block;
+  color: #fbfbfb;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.about__description {
+  max-width: 280px;
+  margin: 12px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(251, 251, 251, 0.16);
+  color: rgba(251, 251, 251, 0.68);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.about__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 432px;
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+@media (max-width: 1023px) {
+  .about {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+
+  .about__container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .about__list {
+    min-height: 420px;
+    padding: 88px 32px;
+    gap: 36px 20px;
+  }
+
+  .about__image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 5 / 3;
+  }
+}
+
+@media (max-width: 767px) {
+  .about {
+    padding: 0 20px 120px;
+  }
+
+  .about__container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .about__list {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: space-between;
+    gap: 24px;
+    min-height: 640px;
+    padding: 88px 24px;
+  }
+
+  .about__number {
+    font-size: 20px;
+  }
+
+  .about__description {
+    max-width: 100%;
+    margin-top: 10px;
+    padding-top: 8px;
+    font-size: 12px;
+    line-height: 1.3;
+  }
+
+  .about__image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 5;
+  }
+}
