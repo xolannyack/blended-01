@@ -70,7 +70,7 @@
   grid-column: 3;
   justify-self: end;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   list-style: none;
 }
 
@@ -78,8 +78,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 16px;
-  height: 16px;
+  width: 24px;
+  height: 24px;
   color: #1b424b;
   transition:
     color 200ms ease,
@@ -90,8 +90,8 @@
   --social-cutout: #fbfbfb;
 
   display: block;
-  width: 16px;
-  height: 16px;
+  width: 24px;
+  height: 24px;
 }
 
 .header-social-link:hover {
@@ -144,8 +144,8 @@
 
   .header-social-link,
   .header-social-icon {
-    width: 16px;
-    height: 16px;
+    width: 24px;
+    height: 24px;
   }
 
   .mobile-menu {
@@ -233,24 +233,6 @@
     border-radius: 8px;
     background-color: #142f38;
     justify-content: center;
-  }
-
-  .header-inner:has(.mobile-menu[open]) .header-social-list {
-    position: absolute;
-    top: calc(100vh - var(--mobile-header-top) - 40px);
-    left: 50%;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    transform: translateX(-50%);
-  }
-
-  .header-inner:has(.mobile-menu[open]) .header-social-link {
-    color: #fbfbfb;
-  }
-
-  .header-inner:has(.mobile-menu[open]) .header-social-icon {
-    --social-cutout: #0e1823;
   }
 
   .mobile-menu[open] .mobile-menu-icon::before,
