@@ -35,7 +35,7 @@
   top: 50%;
   right: 0;
   align-items: center;
-  gap: 16px;
+  gap: 8px;
   margin: 0;
   padding: 0;
   transform: translateY(-50%);
@@ -193,8 +193,8 @@
 
   .footer-social-link,
   .footer-social-link svg {
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
   }
 
   .footer-tagline {
